@@ -1,8 +1,19 @@
 #Frontend_Rodinal Mukhtar Aulya
 
-public class Main {
-    public static void main(String[] args) {
-        System.out.println("Hello, World!");
-        System.out.println("ternak sawit");
+public void takeDamage(int damage) {
+    // 1. Kurangi hp sebesar nilai damage.
+    public static void takeDamage (int Damage){
+
+        system.out.println ("Masukkan Damage : " + Damage);
+        // 2. HP tidak boleh bernilai negatif.
+        if (Damage < 0){
+            system.out.println ("Damage Yang Dihasilakn" + Damage);
+        }else{
+            system.out.println ("Damage Tidak Boleh Bernilai Negatif");
+        }
     }
+    // 3. Jika HP masih lebih dari 0, tampilkan HP yang tersisa dalam format: [PlayerName] took [damage] damage! Remaining HP: [hp]
+        system.out.println ()
+    // 4. Jika HP menjadi 0, tampilkan pesan bahwa Player telah dikalahkan.
+
 }
